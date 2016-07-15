@@ -7,3 +7,5 @@ Breaking changes and public API changes are OK if you control your entire domain
 Free up your best people from regular work. They will find places that need fixing, keep technical debt in check and innovate. By using your best talent for day-to-day job you accumulate technical debt, stifle innovation, kill your culture. They're going to leave anyway.
 
 Listen to your devs. So many projects fail because management is completely out of touch with reality.
+
+If you don't innovate, someone else will.
