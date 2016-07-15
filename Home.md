@@ -1,0 +1,1 @@
+Put your best talent closer to the foundation of the stack. Mistakes and bad design done at the bottom are much more impactful.
