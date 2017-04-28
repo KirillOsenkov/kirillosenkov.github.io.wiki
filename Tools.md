@@ -5,3 +5,6 @@
  * https://github.com/GitTools/GitLink
  * https://github.com/AArnott/PdbGit
  * https://github.com/ctaggart/SourceLink
+ * https://regexper.com
+ * https://regex101.com
+ * http://regexr.com
