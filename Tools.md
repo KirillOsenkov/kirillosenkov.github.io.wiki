@@ -8,3 +8,4 @@
  * https://regexper.com
  * https://regex101.com
  * http://regexr.com
+ * https://slntools.codeplex.com/
