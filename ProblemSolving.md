@@ -32,3 +32,7 @@ https://marketplace.visualstudio.com/items?itemName=GreggMiskelly.MicrosoftChild
 If you enable it and debug using mixed mode (Managed + Native), it will automatically attach to all child processes started by the parent debuggee process.
 
 Visual Studio supports attaching to more than one process at a time. You can switch the "active" process in the `Debug` -> `Windows` -> `Processes` tool window.
+
+## Investigating build issues
+
+## Investigating assembly loading and runtime resolution
