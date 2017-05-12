@@ -1,5 +1,7 @@
 # A .NET Developer's Problem-Solving Toolbelt
 
+I find that a lot of problems in the .NET world can be investigated and solved using a quite limited but complementary set of tools. Knowing what tools to apply in which situation will make you a great problem solver and a go-to person on your team.
+
 ## Debugging
 
 ### Starting a new .exe under debugger
