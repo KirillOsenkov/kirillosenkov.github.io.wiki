@@ -4,7 +4,7 @@
 
 ### Starting a new .exe under debugger
 
-When you need to attach a debugger to the very beginning of a process execution, you can open the .exe file in Visual Studio using File -> Open Project. It will open the .exe as a "project", and in that project's properties you can configure the command line arguments, working directory, etc.
+When you need to attach a debugger to the very beginning of a process execution, you can open the .exe file in Visual Studio using `File` -> `Open Project`. It will open the .exe as a "project", and in that project's properties you can configure the command line arguments, working directory, etc.
 
 ![image](https://cloud.githubusercontent.com/assets/679326/26007711/92ff6dbc-36f6-11e7-9d69-fe836bfbdec0.png)
 
@@ -20,5 +20,5 @@ Windows Registry Editor Version 5.00
 "DumpType"=dword:00000002
 ```
 
-It will ensure that for every crashing application on your system an automatic full dump is saved in the C:\CrashDumps folder. It will preserve 16 (0x10) latest dumps. DumpType 0x2 means full dump. More info:
+It will ensure that for every crashing application on your system an automatic full dump is saved in the `C:\CrashDumps` folder. It will preserve 16 (`0x10`) latest dumps. `DumpType` `0x2` means full dump. More info:
 https://msdn.microsoft.com/en-us/library/windows/desktop/bb787181(v=vs.85).aspx
