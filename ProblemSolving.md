@@ -22,3 +22,11 @@ Windows Registry Editor Version 5.00
 
 It will ensure that for every crashing application on your system an automatic full dump is saved in the `C:\CrashDumps` folder. It will preserve 16 (`0x10`) latest dumps. `DumpType` `0x2` means full dump. More info:
 https://msdn.microsoft.com/en-us/library/windows/desktop/bb787181(v=vs.85).aspx
+
+### Automatically attach to child processes started by the debuggee
+
+Use this Visual Studio extension:
+https://marketplace.visualstudio.com/items?itemName=GreggMiskelly.MicrosoftChildProcessDebuggingPowerTool
+If you enable it and debug using mixed mode (Managed + Native), it will automatically attach to all child processes started by the parent debuggee process.
+
+Visual Studio supports attaching to more than one process at a time. You can switch the "active" process in the `Debug` -> `Windows` -> `Processes` tool window.
