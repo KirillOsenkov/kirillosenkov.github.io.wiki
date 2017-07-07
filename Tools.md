@@ -9,3 +9,5 @@
  * https://regex101.com
  * http://regexr.com
  * https://slntools.codeplex.com/
+ * http://cerbero.io/peinsider/
+ * http://www.ntcore.com/exsuite.php (CFF Explorer)
