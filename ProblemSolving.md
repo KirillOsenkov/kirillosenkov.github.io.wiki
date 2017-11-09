@@ -35,4 +35,4 @@ Visual Studio supports attaching to more than one process at a time. You can swi
 
 ## Investigating build issues
 
-## Investigating assembly loading and runtime resolution
+## Investigating assembly versions, assembly loading and runtime resolution
